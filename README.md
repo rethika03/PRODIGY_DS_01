@@ -1,23 +1,15 @@
-# 📚 Text Summarizer & Keyword Extractor
+# PRODIGY_DS_01 - Population Distribution Visualization
 
-A simple NLP-powered Streamlit app that extracts keywords and generates a summary from any paragraph of text.
+**Prodigy InfoTech Data Science Internship | Task 01**
 
-## Features
-- **Keyword Extraction** — finds the 5 most frequent meaningful words
-- **Text Summarization** — scores and selects the 2 most relevant sentences
+## Task
+Create a bar chart or histogram to visualize the distribution of a categorical or continuous variable.
 
-## Setup
+## Dataset
+World Bank Population Data (SP.POP.TOTL)
 
-```bash
-git clone https://github.com/YOUR_USERNAME/text-summarizer.git
-cd text-summarizer
-pip install -r requirements.txt
-streamlit run app.py
-```
+## Tools Used
+Python | Pandas | Matplotlib | Seaborn | SciPy
 
-## How It Works
-1. Input any paragraph of text
-2. Click **Process**
-3. The app tokenizes and removes stopwords, then ranks words by frequency
-4. Top keywords are displayed, and sentences are scored based on keyword frequency
-5. The 2 highest-scoring sentences are returned as the summary (in original order)
+## Output
+Bar chart and histogram showing world population distribution by country and region (2023).
